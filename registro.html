@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="es" data-bs-theme="light">
+
+<head>
+    <meta charset="utf-8">
+    <title>Registro - Básico</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="icon" type="image/x-icon" href="https://gestionapp.medellin.unal.edu.co/cdn/assets/favicon.ico">
+    <link rel="stylesheet" href="https://gestionapp.unal.edu.co/cdn/kitUnal/12112024/css/kitUnal.min.css">
+    <link rel="stylesheet" href="https://gestionapp.unal.edu.co/cdn/kitUnal/12112024/css/themes/main.min.css">
+    <script src="https://gestionapp.unal.edu.co/cdn/kitUnal/12112024/js/kitUnal.bundle.min.js"></script>
+</head>
+
+<body class="body">
+
+    <header class="m-0">
+        <div class="section-icon">
+            <div class="banner-container">
+                <a href="https://unal.edu.co/" target="_blank" rel="noopener" class="icon-link">
+                    <img src="https://gestionapp.medellin.unal.edu.co/cdn/assets/images/logo_unal_circle.png"
+                        alt="Escudo de UNAL" mime="image/png" type="image">
+                </a>
+            </div>
+        </div>
+
+        <div id="divider-top"></div>
+
+        <div id="section-menu-middle">
+            <div class="padded-container">
+                <p id="name-aplication">[Nombre de la aplicación]</p>
+            </div>
+        </div>
+    </header>
+
+    <main class="body">
+
+        <div
+            class="vstack justify-content-center align-items-center py-7 px-4 flex-grow-1 flex-lg-row bg-fixed-neutral rounded-end-top-unal">
+
+
+            <form class="bg-neutral-99 rounded-4 w-xl-40">
+                <div class="vstack justify-content-center align-self-stretch gap-8 px-lg-20 px-8 pt-14">
+                    <h3 class="text-center text-neutral-30">
+                        Regístrate con tu
+                        <br />
+                        Correo electrónico
+                    </h3>
+
+                    <div class="vstack gap-3">
+                        <div class="row row-cols-1 row-cols-lg-2 g-3">
+                            <div>
+                                <label for="full-name" class="form-label required">Nombre completo</label>
+                                <div class="input-group">
+                                    <span class="input-group-text start material-symbols-outlined"
+                                        translate="no">person</span>
+                                    <input id="full-name" aria-describedby="full-name-help" type="text"
+                                        class="form-control" placeholder="Ej. Juan Felipe Ortiz Pérez" required />
+                                </div>
+                                <div class="form-text" id="full-name-help">Nota explicativa de soporte</div>
+                            </div>
+
+                            <div>
+                                <label for="document-number" class="form-label required">Número de documento</label>
+                                <div class="input-group">
+                                    <span class="input-group-text start material-symbols-outlined"
+                                        translate="no">contact_emergency</span>
+                                    <input id="document-number" aria-describedby="document-number-help" type="text"
+                                        class="form-control" placeholder="Ej. 123456789" required />
+                                </div>
+                                <div class="form-text" id="document-number-help">Nota explicativa de soporte</div>
+                            </div>
+
+                            <div>
+                                <label for="email" class="form-label required">Correo electrónico</label>
+                                <div class="input-group">
+                                    <span class="input-group-text start material-symbols-outlined"
+                                        translate="no">mail</span>
+                                    <input id="email" aria-describedby="email-help" type="text" class="form-control"
+                                        placeholder="Ej. juanfl@example.com" required />
+                                </div>
+                                <div class="form-text" id="email-help">Nota explicativa de soporte</div>
+                            </div>
+
+                            <div>
+                                <label for="confirm-email" class="form-label required">Confirmar correo
+                                    electrónico</label>
+                                <div class="input-group">
+                                    <span class="input-group-text start material-symbols-outlined"
+                                        translate="no">mail</span>
+                                    <input id="confirm-email" aria-describedby="confirm-email-help" type="text"
+                                        class="form-control" placeholder="Ej. juanfl@example.com" required />
+                                </div>
+                                <div class="form-text" id="confirm-email-help">Nota explicativa de soporte</div>
+                            </div>
+
+                            <div>
+                                <label for="alternative-email" class="form-label required">Correo electrónico
+                                    alternativo</label>
+                                <div class="input-group">
+                                    <span class="input-group-text start material-symbols-outlined"
+                                        translate="no">mail</span>
+                                    <input id="alternative-email" aria-describedby="alternative-email-help" type="text"
+                                        class="form-control" placeholder="Ej. juanfl@example.com" required />
+                                </div>
+                                <div class="form-text" id="alternative-email-help">Nota explicativa de soporte</div>
+                            </div>
+
+                            <div></div>
+
+                            <div>
+                                <label for="password" class="form-label required">Contraseña</label>
+                                <div class="input-group">
+                                    <span class="input-group-text start material-symbols-outlined"
+                                        translate="no">lock</span>
+                                    <input type="password" class="form-control" id="password" name="exampleInput8"
+                                        aria-describedby="password-help" placeholder="Ej. asdf123-" required />
+                                    <button class="input-group-text end material-symbols-outlined" translate="no"
+                                        type="button" data-bs-toggle="password"
+                                        onclick="const input = this.parentElement.querySelector('input');input.type = input.type==='password' ? 'text' : 'password';"></button>
+                                    <div id="password-help" class="form-text">Texto descriptivo de ayuda</div>
+                                </div>
+                            </div>
+
+                            <div>
+                                <label for="confirm-password" class="form-label required">Confirmar contraseña</label>
+                                <div class="input-group">
+                                    <span class="input-group-text start material-symbols-outlined"
+                                        translate="no">lock</span>
+                                    <input type="password" class="form-control" id="confirm-password"
+                                        name="exampleInput8" aria-describedby="confirm-password-help"
+                                        placeholder="Ej. asdf123-" required />
+                                    <button class="input-group-text end material-symbols-outlined" translate="no"
+                                        type="button" data-bs-toggle="password"
+                                        onclick="const input = this.parentElement.querySelector('input');input.type = input.type==='password' ? 'text' : 'password';"></button>
+                                    <div id="confirm-password-help" class="form-text">Texto descriptivo de ayuda</div>
+                                </div>
+                            </div>
+                        </div>
+                        <hr class="hr bg-neutral-80" />
+                        <div class="form-check">
+                            <input id="data-privacy" class="form-check-input sm" type="checkbox" value="" required />
+                            <label for="data-privacy" class="form-check-label text-justify">
+                                De acuerdo a la Ley 1581 de 2012 de Protección de Datos Personales, he leído, entendido
+                                y acepto, los términos descritos en la
+                                <a class="link link-primary" href="https://unal.edu.co/proteccion-de-datos-personales"
+                                    target="_blank">Política de Tratamiento de Datos Personales</a>
+                                .
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="vstack align-items-center justify-content-center gap-3 mb-4">
+                        <button class="btn btn-primary btn-lg">Regístrarse</button>
+                    </div>
+                </div>
+                <div></div>
+                <div class="border-top border-neutral-80 text-center py-4" id="registerLink">
+                    <a href="/login" target="_blank" class="link link-neutral-50 link-underline w-100 fw-regular">Ya
+                        tengo una cuenta</a>
+                </div>
+            </form>
+
+
+        </div>
+
+    </main>
+
+
+    <footer>
+        <p class="copyright">© Copyright [año] - Algunos Derechos Reservados</p>
+        <div class="info-help">
+            <p class="dependency">[Nombre de la dependencia responsable]</p>
+            <div class="vr"></div>
+            <a class="help-link" href="https://gestionservicios.unal.edu.co/asmscustomer/index.html#/" target="_blank">
+                <span class="material-symbols-outlined icon" translate='no'>contact_support</span>
+                <span class="text-decoration-underline">¿Necesitas ayuda?</span>
+            </a>
+        </div>
+        <div class="more-info">
+            <p>Versión [fecha]</p>
+            <div class="vr"></div>
+            <p><a class="link-neutral-100" href="https://unal.edu.co/proteccion-de-datos-personales"
+                    target="_blank">Tratamiento de Datos Personales</a></p>
+        </div>
+    </footer>
+
+
+</body>
+
+</html>
